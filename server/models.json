@@ -1,0 +1,582 @@
+{
+  "summary": {
+    "generatedAt": "2026-12-05T12:32:14.183Z",
+    "total": 51,
+    "available": 27,
+    "unavailable": 24,
+    "byProvider": {
+      "deepseek-account": {
+        "name": "DeepSeek Account",
+        "total": 2,
+        "available": 0
+      },
+      "xiaomi": {
+        "name": "xiaomi",
+        "total": 3,
+        "available": 2
+      },
+      "ali-bailian": {
+        "name": "ali001",
+        "total": 1,
+        "available": 1
+      },
+      "google": {
+        "name": "google",
+        "total": 4,
+        "available": 0
+      },
+      "qoder": {
+        "name": "Qoder",
+        "total": 3,
+        "available": 0
+      },
+      "qodercn": {
+        "name": "Qoder (中国版)",
+        "total": 3,
+        "available": 3
+      },
+      "trae": {
+        "name": "TRAE (字节)",
+        "total": 8,
+        "available": 4
+      },
+      "cline": {
+        "name": "Cline",
+        "total": 3,
+        "available": 3
+      },
+      "loomy": {
+        "name": "Loomy (讯飞)",
+        "total": 8,
+        "available": 5
+      },
+      "workbuddy": {
+        "name": "WorkBuddy",
+        "total": 5,
+        "available": 5
+      },
+      "workbuddy-global": {
+        "name": "WorkBuddy Global",
+        "total": 2,
+        "available": 2
+      },
+      "our-free-model": {
+        "name": "Our Free Model",
+        "total": 9,
+        "available": 2
+      }
+    }
+  },
+  "models": [
+    {
+      "provider": "deepseek-account",
+      "providerName": "DeepSeek Account",
+      "model": "deepseek-flash",
+      "modelName": "DeepSeek-V4.1-Flash",
+      "available": false,
+      "code": "ACCOUNT_SIGN_IN_REQUIRED",
+      "msg": "Sign in to DeepSeek to use the account provider. The request destination must allow account authentication.",
+      "ms": 45037
+    },
+    {
+      "provider": "deepseek-account",
+      "providerName": "DeepSeek Account",
+      "model": "deepseek-v4-pro",
+      "modelName": "DeepSeek-V4-Pro",
+      "available": false,
+      "code": "ACCOUNT_SIGN_IN_REQUIRED",
+      "msg": "Sign in to DeepSeek to use the account provider. The request destination must allow account authentication.",
+      "ms": 4124
+    },
+    {
+      "provider": "xiaomi",
+      "providerName": "xiaomi",
+      "model": "mimo-v2.6-flash",
+      "modelName": "MiMo-V2.6-Flash",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 5901
+    },
+    {
+      "provider": "xiaomi",
+      "providerName": "xiaomi",
+      "model": "mimo-v2.6-pro",
+      "modelName": "MiMo-V2.6-Pro",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 5412
+    },
+    {
+      "provider": "xiaomi",
+      "providerName": "xiaomi",
+      "model": "mimo-v2.6-pro-ultraspeed",
+      "modelName": "MiMo-V2.6-Pro-UltraSpeed",
+      "available": false,
+      "code": "TIMEOUT",
+      "msg": "超过 30000ms",
+      "ms": 30015
+    },
+    {
+      "provider": "ali-bailian",
+      "providerName": "ali001",
+      "model": "deepseek-v4.1-flash-1017",
+      "modelName": "deepseek-v4.1-flash-1017",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 5960
+    },
+    {
+      "provider": "google",
+      "providerName": "google",
+      "model": "gemini-3.8-flash",
+      "modelName": "Gemini 3.8 Flash",
+      "available": false,
+      "code": "AUTH",
+      "msg": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"The Gemini API free tier is not available for this project. To use the Gemini API",
+      "ms": 5070
+    },
+    {
+      "provider": "google",
+      "providerName": "google",
+      "model": "gemini-flash-lite-latest",
+      "modelName": "Gemini Flash-Lite Latest",
+      "available": false,
+      "code": "AUTH",
+      "msg": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"The Gemini API free tier is not available for this project. To use the Gemini API",
+      "ms": 5289
+    },
+    {
+      "provider": "google",
+      "providerName": "google",
+      "model": "gemma-4-31b-it",
+      "modelName": "Gemma 4 31B IT",
+      "available": false,
+      "code": "AUTH",
+      "msg": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"The Gemini API free tier is not available for this project. To use the Gemini API",
+      "ms": 6803
+    },
+    {
+      "provider": "google",
+      "providerName": "google",
+      "model": "gemini-4-argon",
+      "modelName": "Gemini 4 Argon",
+      "available": false,
+      "code": "AUTH",
+      "msg": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"The Gemini API free tier is not available for this project. To use the Gemini API",
+      "ms": 5799
+    },
+    {
+      "provider": "qoder",
+      "providerName": "Qoder",
+      "model": "qmodel_38max",
+      "modelName": "Qwen3.8-Max · 快照 x0.2（2026-09-21，仅参考）",
+      "available": false,
+      "code": "TIMEOUT",
+      "msg": "超过 30000ms",
+      "ms": 30016
+    },
+    {
+      "provider": "qoder",
+      "providerName": "Qoder",
+      "model": "qfmodel",
+      "modelName": "Qwen3.8-Flash · 快照 x0（2026-09-21，仅参考）",
+      "available": false,
+      "code": "TIMEOUT",
+      "msg": "超过 30000ms",
+      "ms": 30012
+    },
+    {
+      "provider": "qoder",
+      "providerName": "Qoder",
+      "model": "dfmodel",
+      "modelName": "DeepSeek-Flash · 快照 x0.1（2026-09-21，仅参考）",
+      "available": false,
+      "code": "TIMEOUT",
+      "msg": "超过 30000ms",
+      "ms": 30011
+    },
+    {
+      "provider": "qodercn",
+      "providerName": "Qoder (中国版)",
+      "model": "qmodel_38max",
+      "modelName": "Qwen3.8-Max · 快照 x0.2（2026-09-27，仅参考）",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 11582
+    },
+    {
+      "provider": "qodercn",
+      "providerName": "Qoder (中国版)",
+      "model": "qfmodel",
+      "modelName": "Qwen3.8-Flash · 快照 x0（2026-09-27，仅参考）",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 6285
+    },
+    {
+      "provider": "qodercn",
+      "providerName": "Qoder (中国版)",
+      "model": "dfmodel",
+      "modelName": "DeepSeek-Flash · 快照 x0.1（2026-09-27，仅参考）",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 4848
+    },
+    {
+      "provider": "trae",
+      "providerName": "TRAE (字节)",
+      "model": "glm-5.4",
+      "modelName": "GLM-5.4 · x0.78",
+      "available": false,
+      "code": "QUOTA_EXCEEDED",
+      "msg": "trae:  (code=1005)",
+      "ms": 4436
+    },
+    {
+      "provider": "trae",
+      "providerName": "TRAE (字节)",
+      "model": "minimax-m4",
+      "modelName": "MiniMax-M4 · x0.37",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 8197
+    },
+    {
+      "provider": "trae",
+      "providerName": "TRAE (字节)",
+      "model": "deepseek-v4.1-flash",
+      "modelName": "DeepSeek-V4.1-Flash · x0.12→x0.06",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 10661
+    },
+    {
+      "provider": "trae",
+      "providerName": "TRAE (字节)",
+      "model": "kimi-k3.1-pro-highspeed",
+      "modelName": "Kimi-K3.1-Pro-Highspeed · x1.91",
+      "available": false,
+      "code": "QUOTA_EXCEEDED",
+      "msg": "trae:  (code=1005)",
+      "ms": 6666
+    },
+    {
+      "provider": "trae",
+      "providerName": "TRAE (字节)",
+      "model": "kimi-k3.1-pro",
+      "modelName": "Kimi-K3.1-Pro · x1.2",
+      "available": false,
+      "code": "QUOTA_EXCEEDED",
+      "msg": "trae:  (code=1005)",
+      "ms": 4596
+    },
+    {
+      "provider": "trae",
+      "providerName": "TRAE (字节)",
+      "model": "mimo-v2.6-flash",
+      "modelName": "MiMo-V2.6-Flash · x0.06",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 9548
+    },
+    {
+      "provider": "trae",
+      "providerName": "TRAE (字节)",
+      "model": "mimo-v2.6-pro",
+      "modelName": "MiMo-V2.6-Pro · x0.15",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 15896
+    },
+    {
+      "provider": "trae",
+      "providerName": "TRAE (字节)",
+      "model": "qwen4-max",
+      "modelName": "Qwen4-Max · x0.69",
+      "available": false,
+      "code": "MISSING_CREDENTIAL",
+      "msg": "trae: no usable credential; log in first",
+      "ms": 4658
+    },
+    {
+      "provider": "cline",
+      "providerName": "Cline",
+      "model": "anthropic/claude-sonnet-5.5",
+      "modelName": "claude-sonnet-5.5",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 7195
+    },
+    {
+      "provider": "cline",
+      "providerName": "Cline",
+      "model": "google/gemini-4-argon",
+      "modelName": "Gemini 4 Argon",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 23381
+    },
+    {
+      "provider": "cline",
+      "providerName": "Cline",
+      "model": "anthropic/claude-opus-5.5",
+      "modelName": "claude-opus-5.5",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 11749
+    },
+    {
+      "provider": "loomy",
+      "providerName": "Loomy (讯飞)",
+      "model": "spark-x2.6",
+      "modelName": "Spark X2.6",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 10715
+    },
+    {
+      "provider": "loomy",
+      "providerName": "Loomy (讯飞)",
+      "model": "deepseek-v4.1-flash-1017",
+      "modelName": "DeepSeek V4.1 Flash 1017",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 5047
+    },
+    {
+      "provider": "loomy",
+      "providerName": "Loomy (讯飞)",
+      "model": "Hy4-Flash",
+      "modelName": "Hy4 Flash",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 6433
+    },
+    {
+      "provider": "loomy",
+      "providerName": "Loomy (讯飞)",
+      "model": "GLM-5.3-Flash",
+      "modelName": "GLM 5.3 Flash",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 12818
+    },
+    {
+      "provider": "loomy",
+      "providerName": "Loomy (讯飞)",
+      "model": "qwen3.8-flash",
+      "modelName": "Qwen 3.8 Flash",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 5532
+    },
+    {
+      "provider": "loomy",
+      "providerName": "Loomy (讯飞)",
+      "model": "seedance-2-0-fast",
+      "modelName": "Seedance 2.0 Fast",
+      "available": false,
+      "code": "HTTP_404",
+      "msg": "loomy: 该模型暂未开放，请切换其他模型",
+      "ms": 4213
+    },
+    {
+      "provider": "loomy",
+      "providerName": "Loomy (讯飞)",
+      "model": "seedance-2-0",
+      "modelName": "Seedance 2.0",
+      "available": false,
+      "code": "HTTP_404",
+      "msg": "loomy: 该模型暂未开放，请切换其他模型",
+      "ms": 4334
+    },
+    {
+      "provider": "loomy",
+      "providerName": "Loomy (讯飞)",
+      "model": "seedance-2-5",
+      "modelName": "Seedance 2.5",
+      "available": false,
+      "code": "HTTP_404",
+      "msg": "loomy: 该模型暂未开放，请切换其他模型",
+      "ms": 4406
+    },
+    {
+      "provider": "workbuddy",
+      "providerName": "WorkBuddy",
+      "model": "minimax-m4",
+      "modelName": "MiniMax-M4 · x0.35",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 6423
+    },
+    {
+      "provider": "workbuddy",
+      "providerName": "WorkBuddy",
+      "model": "deepseek-v4.1-flash",
+      "modelName": "DeepSeek-V4.1-Flash · x0.11",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 5869
+    },
+    {
+      "provider": "workbuddy",
+      "providerName": "WorkBuddy",
+      "model": "glm-5.4",
+      "modelName": "GLM-5.4 · x0.69",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 6255
+    },
+    {
+      "provider": "workbuddy",
+      "providerName": "WorkBuddy",
+      "model": "kimi-k3.1-pro",
+      "modelName": "Kimi-K3.1-Pro · x0.97",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 9660
+    },
+    {
+      "provider": "workbuddy",
+      "providerName": "WorkBuddy",
+      "model": "mimo-v2.6-pro",
+      "modelName": "Xiaomi MiMo-V2.6-Pro · x0.13",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 10895
+    },
+    {
+      "provider": "workbuddy-global",
+      "providerName": "WorkBuddy Global",
+      "model": "deepseek-v4.1-flash",
+      "modelName": "Deepseek-V4.1-Flash · x0.00",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 6079
+    },
+    {
+      "provider": "workbuddy-global",
+      "providerName": "WorkBuddy Global",
+      "model": "deepseek-v4.1-flash-sg",
+      "modelName": "Deepseek-V4.1-Flash · x0.03",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 7101
+    },
+    {
+      "provider": "our-free-model",
+      "providerName": "Our Free Model",
+      "model": "mimo-v2.6-flash-free",
+      "modelName": "MiMo V2.6 Flash",
+      "available": false,
+      "code": "TRANSPORT",
+      "msg": "OpenCode 免费车道推理需要本机 Bun：请安装 Bun（https://bun.sh 或 npm i -g bun）后重试，或把 Bun 可执行文件路径写入 OUR_FREE_MODEL_BUN 环境变量。安装 Bun 后上游仍可能以 403 地区限制或 429 免费额度拒绝；这属于另一层状态。/ Instal",
+      "ms": 6565
+    },
+    {
+      "provider": "our-free-model",
+      "providerName": "Our Free Model",
+      "model": "deepseek-v4.1-flash-free",
+      "modelName": "DeepSeek V4.1 Flash",
+      "available": false,
+      "code": "TRANSPORT",
+      "msg": "OpenCode 免费车道推理需要本机 Bun：请安装 Bun（https://bun.sh 或 npm i -g bun）后重试，或把 Bun 可执行文件路径写入 OUR_FREE_MODEL_BUN 环境变量。安装 Bun 后上游仍可能以 403 地区限制或 429 免费额度拒绝；这属于另一层状态。/ Instal",
+      "ms": 6335
+    },
+    {
+      "provider": "our-free-model",
+      "providerName": "Our Free Model",
+      "model": "subq-savant-1.4-free",
+      "modelName": "Subq Savant 1 4 Free",
+      "available": false,
+      "code": "TRANSPORT",
+      "msg": "OpenCode 免费车道推理需要本机 Bun：请安装 Bun（https://bun.sh 或 npm i -g bun）后重试，或把 Bun 可执行文件路径写入 OUR_FREE_MODEL_BUN 环境变量。安装 Bun 后上游仍可能以 403 地区限制或 429 免费额度拒绝；这属于另一层状态。/ Instal",
+      "ms": 6146
+    },
+    {
+      "provider": "our-free-model",
+      "providerName": "Our Free Model",
+      "model": "tinsel-alpha-free",
+      "modelName": "Tinsel Alpha Free",
+      "available": false,
+      "code": "TRANSPORT",
+      "msg": "OpenCode 免费车道推理需要本机 Bun：请安装 Bun（https://bun.sh 或 npm i -g bun）后重试，或把 Bun 可执行文件路径写入 OUR_FREE_MODEL_BUN 环境变量。安装 Bun 后上游仍可能以 403 地区限制或 429 免费额度拒绝；这属于另一层状态。/ Instal",
+      "ms": 6059
+    },
+    {
+      "provider": "our-free-model",
+      "providerName": "Our Free Model",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "modelName": "EAC Kimi K3 1 Pro",
+      "available": false,
+      "code": "SERVER",
+      "msg": "our free model does not serve \"moonshotai/kimi-k3.1-pro\" on this egress",
+      "ms": 5804
+    },
+    {
+      "provider": "our-free-model",
+      "providerName": "Our Free Model",
+      "model": "stealth/tinsel-alpha",
+      "modelName": "Kilo Tinsel Alpha",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 8116
+    },
+    {
+      "provider": "our-free-model",
+      "providerName": "Our Free Model",
+      "model": "recursive/flint-v1.1:free",
+      "modelName": "Kilo Flint 1.1",
+      "available": false,
+      "code": "TIMEOUT",
+      "msg": "超过 30000ms",
+      "ms": 30013
+    },
+    {
+      "provider": "our-free-model",
+      "providerName": "Our Free Model",
+      "model": "scaledown/toolcall:free",
+      "modelName": "Kilo Toolcall",
+      "available": false,
+      "code": "TIMEOUT",
+      "msg": "超过 30000ms",
+      "ms": 30012
+    },
+    {
+      "provider": "our-free-model",
+      "providerName": "Our Free Model",
+      "model": "reflection/beam-contributor",
+      "modelName": "Kilo Beam 1.0 Contributor",
+      "available": true,
+      "code": "OK",
+      "msg": "",
+      "ms": 6837
+    }
+  ]
+}

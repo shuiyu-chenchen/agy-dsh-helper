@@ -1,0 +1,21 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "agy-dsh-helper",
+  "description": "agy-dsh-helper: live DSH online status with refresh, model picker, job monitor and dispatch panel for local DeepSeek Harness.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "agy-dsh-helper",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "agy-dsh-helper"
+      }
+    ]
+  }
+}

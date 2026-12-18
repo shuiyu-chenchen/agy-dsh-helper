@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "dsh": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/server/dsh-mcp.mjs"],
+      "env": {
+        "AGY_DSH_HELPER_DATA": "${PLUGIN_DATA}",
+        "AGY_DSH_HELPER_PROFILE": "headless",
+        "AGY_DSH_HELPER_WAIT_SEC": "90",
+        "AGY_DSH_HELPER_TIMEOUT_SEC": "1800",
+        "AGY_DSH_HELPER_MAX_CONCURRENT": "4"
+      }
+    }
+  }
+}

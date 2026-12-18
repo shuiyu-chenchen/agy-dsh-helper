@@ -1,0 +1,9 @@
+# 可以在这里叠加额外的 cordis patch 条目（可选）。
+#
+# 桌面版的凭据、llm-pi-ai、模型插件（workbuddy / our-free-model 等）与默认模型
+# 已由 dsh-mcp.mjs 自动从 ~/.dsh/profiles/desktop 同步，无需手写。
+#
+# 这个文件存在且为空 patch 时，作用是给 headless 提供 permissionPresets 的
+# 合成基线——少了它会报 "permission: composed sandbox and approval defaults
+# match no preset"。所以请不要删除本文件，也不要把它设成空字符串。
+[]
