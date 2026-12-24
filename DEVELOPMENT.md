@@ -1,6 +1,8 @@
 # 开发与仓库说明
 
-本仓库是 **agy-dsh-helper v3.5.2** 的源码仓库。源码以归档包为基线，保留原有功能；在基线之外新增了仓库说明、Git 配置与 MIT 许可证，清理了源码和文档中的本机路径（包括移除硬编码的旧 DSH 安装位置，继续使用通用自动发现与环境变量覆盖）。[README.md](README.md) 已按当前版本精简，只介绍 v3.5.2。它当前是 Antigravity 插件，不是 DSH profile 插件。功能与使用说明见 [README.md](README.md)，安装和配置细节以各清单为准。
+本仓库是 **agy-dsh-helper v1.1.0** 的源码仓库。源码以归档包为基线，保留原有功能；在基线之外新增了仓库说明、Git 配置与 MIT 许可证，清理了源码和文档中的本机路径（包括移除硬编码的旧 DSH 安装位置，继续使用通用自动发现与环境变量覆盖）。[README.md](README.md) 已按当前版本精简，只介绍 v1.1.0。它当前是 Antigravity 插件，不是 DSH profile 插件。功能与使用说明见 [README.md](README.md)，安装和配置细节以各清单为准。
+
+当前版本 v1.1.0 适配 DeepSeek Harness 0.3.0-rc.5：沿用 Electron Node 启动 ASAR 内 CLI、实时 `llm` 目录探针与按模型元数据核对推理档位的做法；目录缓存记录版本号，旧版本写的缓存会被丢弃并重新探测。版本声明位于 `plugin.json`、`sidecars/dsh_panel/package.json`、`server/dsh-core.mjs` 的 `VERSION` 与前端品牌版本，发布前必须保持一致。
 
 ## 来源与可追溯性
 

@@ -1,4 +1,4 @@
-/* agy-dsh-helper side panel — frontend (v3.5.2).
+/* agy-dsh-helper side panel — frontend (v1.1.0).
  *
  * Pure zero-dependency UI driving the sidecar's HTTP routes:
  *   - 看板 (Dashboard): KPIs, hourly/daily trend chart with click drill-down,
@@ -16,7 +16,7 @@
 const $ = id => document.getElementById(id)
 
 const state = {
-  version: '3.5.2',
+  version: '1.1.0',
   activeTab: 'dashboard',
   workspace: '',
   knownWorkspaces: [],

@@ -1,4 +1,4 @@
-// agy-dsh-helper catalog probe (v3.5.2).
+// agy-dsh-helper catalog probe (v1.1.0).
 //
 // A tiny host-side probe plugin executed by the installed DSH headless runtime
 // (with the managed profile and the real desktop model bundles) inside a

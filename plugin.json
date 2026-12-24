@@ -1,7 +1,7 @@
 {
   "name": "agy-dsh-helper",
   "displayName": "agy-dsh-helper",
-  "version": "3.5.2",
+  "version": "1.1.0",
   "description": "把活派给本机 DeepSeek Harness（dsh），实时检测并刷新 DSH 是否在线。完整收录插件的每一次 MCP 与面板调用并支持按精确时间段查询与导出；「agy-dsh-helper」面板提供用量看板（支持按日/24小时钻取）、调用记录时间线、跨工作区任务详情与会话续接、快捷派活与实时模型切换。",
   "logo": "assets/logo.png",
   "author": {

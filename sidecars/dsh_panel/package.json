@@ -1,6 +1,6 @@
 {
   "name": "dsh_panel",
-  "version": "3.5.2",
+  "version": "1.1.0",
   "type": "module",
   "description": "agy-dsh-helper side panel (DSH online status & refresh, analytics dashboard, time-queryable invocation log, jobs & trace viewer, dispatch templates, live model picker)"
 }

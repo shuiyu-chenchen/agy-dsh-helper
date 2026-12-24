@@ -1,12 +1,14 @@
-# agy-dsh-helper v3.5.2
+# agy-dsh-helper v1.1.0
 
 把活派给本机 **DeepSeek Harness（dsh）**，实时检测并刷新 DSH 是否在线，并完整收录插件的每一次调用，支持按时间查询与导出。面板「agy-dsh-helper」提供在线状态条（手动刷新 + 每 5 秒自动刷新）、用量看板、按时间查询的调用记录时间线、跨工作区任务详情与会话续接、快捷派活模板；模型页支持选择 DSH 内置模型。
+
+本版适配 DeepSeek Harness 0.3.0-rc.5。实时模型目录仍从 DSH 自己的 `llm` 服务读取；派活前会按所选模型当前的推理档位元数据核对 `reasoningEffort`（不支持时回退到模型的 `defaultEffort`，没有任何推理元数据的模型会移除显式档位），旧版缓存会自动失效并重探。
 
 ## 安装（Windows）
 
 需要本机已安装 Antigravity、Node.js（`node` 在 PATH 中）和 DeepSeek Harness 桌面版；DSH 的登录、模型配置与额度由使用者在本机自行配置，不包含在发行包中。
 
-1. 从 [Releases](https://github.com/shuiyu-chenchen/agy-dsh-helper/releases/latest) 下载 `agy-dsh-helper-v3.5.2.zip`，并用发布页提供的 SHA-256 核对文件。
+1. 从 [Releases](https://github.com/shuiyu-chenchen/agy-dsh-helper/releases/latest) 下载 `agy-dsh-helper-v1.1.0.zip`，并用发布页提供的 SHA-256 核对文件。
 2. 将 ZIP 解压到本机 Antigravity 的插件目录，例如 `%USERPROFILE%\.gemini\config\plugins\agy-dsh-helper`。解压后的根目录应直接包含 `plugin.json`；已有安装请先备份插件目录，不要删除插件数据目录。
 3. 重启或重新加载 Antigravity，在侧栏打开 **agy-dsh-helper** 面板，确认在线状态与五个页签可用。
 

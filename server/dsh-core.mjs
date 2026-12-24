@@ -1,8 +1,22 @@
-// agy-dsh-helper core (v3.5.2).
+// agy-dsh-helper core (v1.1.0).
 //
 // Shared implementation behind both entry points:
 //   - server/dsh-mcp.mjs          → MCP server the agent uses to dispatch & query work
 //   - sidecars/dsh_panel/main.mjs → the clickable side panel the user drives
+//
+// v1.1.0 adaptation for DeepSeek Harness 0.3.0-rc.5:
+//   - DSH 0.3.0-rc.5 keeps the ASAR runtime layout and the headless contract
+//     used here (--profile/--patch/--json/--session-id/--permission-mode/
+//     --approval-policy), and its llm service resolves reasoning efforts from
+//     each adapter's advertised metadata. The catalog probe therefore keeps
+//     reading the live directory; for every exact model that advertises
+//     reasoning metadata the effort is reconciled against those ids before
+//     dispatch (unsupported values fall back to defaultEffort, or are removed
+//     when no default is advertised). Models whose metadata is absent still
+//     lose an explicit effort, because rc.5 rejects it with
+//     UNSUPPORTED_REASONING_EFFORT. A cache produced by another plugin
+//     version is invalidated and re-probed, including the version sign in
+//     the catalog cache.
 //
 // v3.5 adaptation for DeepSeek Harness 0.3.0-rc.3:
 //   - The live model catalog no longer comes from dsh-pet's legacy HTTP bridge
@@ -78,7 +92,7 @@ const PLUGIN_NAME = basename(dirname(SERVER_DIR))
 const env = process.env
 const expand = v => (v && !v.includes('${') ? v : '')
 
-export const VERSION = '3.5.2'
+export const VERSION = '1.1.0'
 const MANAGED_PROFILE_SUFFIX = '-agy-dsh-helper'
 
 // New AGY_DSH_HELPER_* variables win over the legacy DSH_BUDDY_* names so an

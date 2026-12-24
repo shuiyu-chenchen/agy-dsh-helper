@@ -88,7 +88,7 @@ plugin_data/agy-dsh-helper/
 |---|---|---|
 | `拿不到当前工作区` | hook 没跑过 | 随便发条消息触发 SessionStart，或显式传 `cwd` |
 | 模型跑不通（认证 / 额度） | 该 provider 没登录或额度用尽 | 让用户在 DSH 桌面版的模型插件面板登录/换额度，然后在 agy-dsh-helper 面板重新点选 |
-| `UNSUPPORTED_REASONING_EFFORT` | 模型不支持这个推理档位 | v3.5.2 只列用户在 DSH 对话里实际可选的模型（含 DSH 内置 DeepSeek Account）并按其实时元数据规范化；若仍出现，说明缓存过期或模型未在目录中，请在面板「模型」页点刷新后重派 |
+| `UNSUPPORTED_REASONING_EFFORT` | 模型不支持这个推理档位 | v1.1.0 只列用户在 DSH 对话里实际可选的模型（含 DSH 内置 DeepSeek Account）并按其实时元数据规范化；若仍出现，说明缓存过期或模型未在目录中，请在面板「模型」页点刷新后重派 |
 | `找不到可用的 DSH 运行时` | 未发现已安装的 DeepSeek Harness 桌面版，或 `AGY_DSH_HELPER_BIN` 指向了无效位置 | v3.4 默认自动发现当前安装（含 app.asar 内的 CLI）；一般留空 `AGY_DSH_HELPER_BIN` 即可。仅在多套安装并存时手动指定 |
 | 派活失败且 stderr 提示插件 `failed to import` / `did not activate` | 桌面版模型插件缺少运行依赖或版本不匹配 | v3.4 会生成独立托管 profile `headless-agy-dsh-helper` 并声明桌面版启用的模型 bundle；先确认该桌面插件本身能在 DSH 桌面版正常加载 |
 | 卡住不动 | 模型或网络问题 | `dsh_cancel` 后重派 |
