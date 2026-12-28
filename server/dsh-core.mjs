@@ -1,8 +1,19 @@
-// agy-dsh-helper core (v1.1.0).
+// agy-dsh-helper core (v1.2.0).
 //
 // Shared implementation behind both entry points:
 //   - server/dsh-mcp.mjs          → MCP server the agent uses to dispatch & query work
 //   - sidecars/dsh_panel/main.mjs → the clickable side panel the user drives
+//
+// v1.2.0 adaptation for DeepSeek Harness 0.4.0-rc.1:
+//   - DSH 0.4.0-rc.1 keeps the ASAR runtime layout, the headless contract used
+//     here (--profile/--patch/--json/--session-id/--permission-mode/
+//     --approval-policy/--add-dir) and the session.v4.jsonl.zstd persistence.
+//     The live `llm` catalog probe still reaches every configured provider;
+//     pi-ai 1.11 changed the built-in catalog and WorkBuddy added models and
+//     reasoning metadata, which the plugin reads live rather than hardcoding.
+//     The 0.4.0 auxiliary-model settings and other profile changes do not
+//     affect dispatch. A cache produced by another plugin version is still
+//     invalidated and re-probed, including the version sign in the cache.
 //
 // v1.1.0 adaptation for DeepSeek Harness 0.3.0-rc.5:
 //   - DSH 0.3.0-rc.5 keeps the ASAR runtime layout and the headless contract
@@ -92,7 +103,7 @@ const PLUGIN_NAME = basename(dirname(SERVER_DIR))
 const env = process.env
 const expand = v => (v && !v.includes('${') ? v : '')
 
-export const VERSION = '1.1.0'
+export const VERSION = '1.2.0'
 const MANAGED_PROFILE_SUFFIX = '-agy-dsh-helper'
 
 // New AGY_DSH_HELPER_* variables win over the legacy DSH_BUDDY_* names so an

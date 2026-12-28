@@ -1,4 +1,4 @@
-// agy-dsh-helper side panel — sidecar backend (v1.1.0).
+// agy-dsh-helper side panel — sidecar backend (v1.2.0).
 //
 // The host starts this with `node main.mjs` and injects the sidecar_sdk ESM
 // resolver, so the bare `sidecar_sdk` import resolves without local node_modules.

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// agy-dsh-helper MCP server (v1.1.0).
+// agy-dsh-helper MCP server (v1.2.0).
 //
 // Gives the Antigravity agent five tools to hand work to the local DeepSeek
 // Harness and query its invocation history:
